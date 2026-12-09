@@ -8,15 +8,15 @@ body:
   hash: sha256:ea557b4b7f396c0a16d286a5b6616728f66c48939fd357e15942afc40bda4e55
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 開元釋教錄略出卷第一, id: KR6s0094_T_001-juan-start, juan_n: '001', jhead: 開元釋教錄略出卷第一}
-  - {type: 其他, offset: 18, content: 菩薩藏三藏, id: KR6s0094_T_001-mulu-1, level: '1'}
-  - {type: 其他, offset: 18, content: 菩薩契經藏, id: KR6s0094_T_001-mulu-2, level: '2'}
-  - {type: 其他, offset: 18, content: 大乘經重單合譯, id: KR6s0094_T_001-mulu-3, level: '3'}
-  - {type: 其他, offset: 18, content: 般若部, id: KR6s0094_T_001-mulu-4, level: '4'}
-  - {type: 其他, offset: 657, content: 寶積部, id: KR6s0094_T_001-mulu-5, level: '4'}
-  - {type: 其他, offset: 1407, content: 大集部, id: KR6s0094_T_001-mulu-6, level: '4'}
-  - {type: 其他, offset: 2044, content: 華嚴部, id: KR6s0094_T_001-mulu-7, level: '4'}
-  - {type: 其他, offset: 2666, content: 涅槃部, id: KR6s0094_T_001-mulu-8, level: '4'}
-  - {type: 其他, offset: 2858, content: 五大部外諸重譯經, id: KR6s0094_T_001-mulu-9, level: '4'}
+  - {type: 'cbeta:mulu', offset: 18, content: 菩薩藏三藏, id: KR6s0094_T_001-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18, content: 菩薩契經藏, id: KR6s0094_T_001-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18, content: 大乘經重單合譯, id: KR6s0094_T_001-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18, content: 般若部, id: KR6s0094_T_001-mulu-4, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 657, content: 寶積部, id: KR6s0094_T_001-mulu-5, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1407, content: 大集部, id: KR6s0094_T_001-mulu-6, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2044, content: 華嚴部, id: KR6s0094_T_001-mulu-7, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2666, content: 涅槃部, id: KR6s0094_T_001-mulu-8, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2858, content: 五大部外諸重譯經, id: KR6s0094_T_001-mulu-9, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6628, content: 開元釋教錄略出卷第一, id: KR6s0094_T_001-juan-end, juan_n: '001', jhead: 開元釋教錄略出卷第一}
 metadata:
   title: 開元釋教錄略出
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T55/T55n2155.xml
     old_id: T55n2155
-hash: sha256:ca7877db088f1e614cf6362fdeed27e5dd8014cc07c4c44532f56856ff20f8a0
+hash: sha256:7a755ff4d26f37f4fc5388fd2656de4bacf420e02834f1dff20b5701bdf217f8
